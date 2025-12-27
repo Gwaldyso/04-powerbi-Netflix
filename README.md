@@ -90,14 +90,7 @@ The final **Conclusion & Key Insights** slide is intentionally written in **Fren
 
 ---
 
-## Purpose
-This project was developed as a **portfolio project** to demonstrate skills in:
-- Data cleaning and modeling
-- Business-oriented data analysis
-- Interactive dashboard design
-- Data storytelling
 
----
 
 ## Author
 Gwaldys Otounga  
